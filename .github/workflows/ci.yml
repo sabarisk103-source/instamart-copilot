@@ -28,4 +28,4 @@ jobs:
         run: python src/a3_validate.py
 
       - name: Run pytest suite
-        run: pytest -q
+        run: PYTHONPATH=. pytest -q
