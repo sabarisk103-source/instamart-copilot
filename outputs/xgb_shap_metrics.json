@@ -1,0 +1,48 @@
+{
+  "comparison": [
+    {
+      "model": "LogisticRegression",
+      "f1": 0.6096,
+      "precision": 0.5816,
+      "recall": 0.6404,
+      "roc_auc": 0.778
+    },
+    {
+      "model": "RandomForest",
+      "f1": 0.6214,
+      "precision": 0.547,
+      "recall": 0.7191,
+      "roc_auc": 0.7497
+    },
+    {
+      "model": "XGBoost",
+      "f1": 0.617,
+      "precision": 0.5859,
+      "recall": 0.6517,
+      "roc_auc": 0.7429
+    }
+  ],
+  "best_tree_model": "RandomForest",
+  "top_shap": [
+    {
+      "feature": "num__frequency",
+      "mean_abs_shap": 0.1478
+    },
+    {
+      "feature": "num__monetary",
+      "mean_abs_shap": 0.0954
+    },
+    {
+      "feature": "num__recency",
+      "mean_abs_shap": 0.0372
+    },
+    {
+      "feature": "num__avg_delivery_min",
+      "mean_abs_shap": 0.02
+    },
+    {
+      "feature": "num__tenure_days",
+      "mean_abs_shap": 0.0167
+    }
+  ]
+}
